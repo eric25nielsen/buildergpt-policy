@@ -1,0 +1,93 @@
+/* Common styles for buildergpt-policy pages */
+:root {
+  --fg: #111;
+  --muted: #555;
+  --bg: #fff;
+  --brand: #0d6efd;
+  --card: #f6f7f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+/* Privacy page specific styles */
+body.privacy-page {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 0 16px;
+  line-height: 1.55;
+}
+
+body.privacy-page h1,
+body.privacy-page h2 {
+  line-height: 1.2;
+}
+
+body.privacy-page code {
+  background: #f6f8fa;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+body.privacy-page small {
+  color: #666;
+}
+
+/* Terms page specific styles */
+.nav {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #fff;
+  position: sticky;
+  top: 0;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--fg);
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.nav a.active {
+  background: var(--card);
+}
+
+.wrap {
+  max-width: 840px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 10px;
+}
+
+h2 {
+  margin-top: 2rem;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+footer {
+  margin: 40px 0 20px;
+  color: var(--muted);
+}
